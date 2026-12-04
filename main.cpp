@@ -30,20 +30,41 @@ void center_digit() {
     (void)center;
 }
 
+void divisor_count() {
+    int n = 36;
+    int count = 0;
+    for (int d = 1; d <= n; ++d) {
+        if (n % d == 0) count += 1;
+    }
+    (void)count;
+}
+
+void vector_max() {
+    std::vector<int> values;
+    values.push_back(11);
+    values.push_back(29);
+    values.push_back(7);
+    int best = values[0];
+    for (std::size_t i = 1; i < values.size(); ++i) {
+        if (values[i] > best) best = values[i];
+    }
+    (void)best;
+}
+
 extern "C" int clever_compass();
-extern "C" void radiant_beacon();
-extern "C" void lunar_ripple();
-extern "C" void hidden_quartz();
-extern "C" void verdant_kite();
+extern "C" void swift_canyon();
+extern "C" void lunar_marble();
+extern "C" void brisk_spruce();
 
 int main() {
     max_of_two();
     reverse_text();
     double_value();
     center_digit();
-    radiant_beacon();
-    lunar_ripple();
-    hidden_quartz();
-    verdant_kite();
+    divisor_count();
+    vector_max();
+    swift_canyon();
+    lunar_marble();
+    brisk_spruce();
     return clever_compass();
 }
